@@ -39,9 +39,7 @@ int main(int argc, char *argv[]) {
            mapping[static_cast<std::size_t>(second - 'a')];
   };
 
-  for (const auto &ch : input) {
-    std::sort(input.begin(), input.end(), comp);
-  }
+  std::sort(input.begin(), input.end(), comp);
 
   std::cout << input << "\n";
 
